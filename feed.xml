@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>拾光札记</title>
+    <link>https://jingzhipei.github.io/</link>
+    <description>记录日常灵感、阅读与生活的个人博客。</description>
+    <language>zh-cn</language>
+    <item>
+      <title>把早晨还给自己</title>
+      <link>https://jingzhipei.github.io/#文章</link>
+      <description>不看手机的前半小时，世界好像也跟着安静下来。泡一杯茶，翻两页书，重新找回一天的开场方式。</description>
+      <pubDate>Thu, 18 Jun 2026 00:00:00 GMT</pubDate>
+      <guid>slow-mornings</guid>
+    </item>
+    <item>
+      <title>读完一本书之后</title>
+      <link>https://jingzhipei.github.io/#文章</link>
+      <description>合上书页的那一刻，故事没有结束。它只是换了一种方式，住进了往后的日子里。</description>
+      <pubDate>Tue, 09 Jun 2026 00:00:00 GMT</pubDate>
+      <guid>book-notes</guid>
+    </item>
+    <item>
+      <title>绕一点远路回家</title>
+      <link>https://jingzhipei.github.io/#文章</link>
+      <description>改走一条没走过的小路，遇见一株开得正好的花。生活的惊喜有时只是多走了五分钟。</description>
+      <pubDate>Wed, 27 May 2026 00:00:00 GMT</pubDate>
+      <guid>walking-home</guid>
+    </item>
+  </channel>
+</rss>
